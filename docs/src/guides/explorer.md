@@ -49,6 +49,16 @@ the genesis block coinbase transaction:
 
 [4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b:0](https://ordinals.com/search/4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b:0)
 
+To look up another mainnet output, open its transaction in a Bitcoin
+explorer from [Chain.Love](https://bitcoin.chain.love/toolbox/explorers). Find the output
+index (`vout`) and append it to the transaction ID after a colon. Indexes
+start at zero, so the second output of a transaction uses `:1`. The
+genesis example above has a single output and uses `:0`.
+
+Paste the outpoint into the search box in `ord`. A transaction ID alone
+selects the whole transaction. A Bitcoin explorer can show the output
+value and script even if it has no index of inscriptions.
+
 ### Sats
 
 Sats can be searched by integer, their position within the entire bitcoin
